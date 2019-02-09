@@ -20,13 +20,16 @@ Double-clicking it will open VI Package Manager. Click 'Install':
 Once installation is successful, you'll see:
 ![](https://github.com/charmedlabs/Pixy2LabVIEW/blob/master/documentation/FRC/Installation/VIPM3.PNG)
 
-Click Finish
-
-You should now see an option to _Show in Palettes_ or _Show Examples_.
-![](https://github.com/charmedlabs/Pixy2LabVIEW/blob/master/documentation/FRC/Installation/VIPM4.PNG)
+Click Finish to complete the installation.
 
 ## Examples
-Clicking _Show Examples_ will open the folder containing Pixy2 example VIs.
+Use the example finder to locate Pixy2 example VIs.
+
+![](https://github.com/charmedlabs/Pixy2LabVIEW/blob/master/documentation/FRC/Installation/FindExamples1.PNG)
+
+Search for "Pixy" to find all Pixy2 example VIs.
+
+![](https://github.com/charmedlabs/Pixy2LabVIEW/blob/master/documentation/FRC/Installation/FindExamples2.PNG)
 
 The first two examples are for Color Connected Components and Line Tracking. The CCC example will open the I2C interface, request Pixy2 to return connected components then plot them on a simple picture control.
 
@@ -52,6 +55,8 @@ Give it a try!
 * Initial release.
 * I2C support only.
 
+### 1.0.0.2
+* SPI support added.
 
 Questions? Comments? Need help?
 Contact us on our forums!
