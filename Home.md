@@ -30,6 +30,12 @@ You have several options on how to physically connect Pixy2 to roboRIO. Pixy2Lab
 ### I2C
 You have two options to connect Pixy2 to roboRIO via I2C. You can use the I2C connector or the MXP connector.
 
+First, using PixyMon2, configure Pixy2 for I2C communication:
+
+![](https://github.com/charmedlabs/Pixy2LabVIEW/blob/master/documentation/FRC/Wiring/ConfigureDialogI2C.png)
+
+Select I2C from the "Data out port" and an available I2C address. (The default is 0x54.)
+
 To use the I2C connector, connect Pixy2 as shown:
 ![](https://github.com/charmedlabs/Pixy2LabVIEW/blob/master/documentation/FRC/Wiring/I2C1.PNG)
 
@@ -37,6 +43,10 @@ To use the I2C connector, connect Pixy2 as shown:
 * Pixy GND (6) --> roboRIO I2C GND
 * Pixy I2C SCK (3) --> roboRIO I2C SCL
 * Pixy I2C SDA (9) --> roboRIO I2C SDA
+
+In LabVIEW, use the Init I2C VI and use "I2C On-Board" bus and select the same I2C address that you used in the Pixy2 Configuration dialog above.
+
+![](https://github.com/charmedlabs/Pixy2LabVIEW/blob/master/documentation/FRC/Wiring/I2C_LV1.PNG)
 
 To use the MXP connector, connect Pixy2 as shown:
 ![](https://github.com/charmedlabs/Pixy2LabVIEW/blob/master/documentation/FRC/Wiring/I2C2.PNG)
@@ -46,10 +56,19 @@ To use the MXP connector, connect Pixy2 as shown:
 * Pixy I2C SCK (3) --> roboRIO MXP SCL (32)
 * Pixy I2C SDA (9) --> roboRIO MXP SDA (34)
 
+In LabVIEW, use the Init I2C VI and use "I2C MXP" bus and select the same I2C address that you used in the Pixy2 Configuration dialog above.
+
+![](https://github.com/charmedlabs/Pixy2LabVIEW/blob/master/documentation/FRC/Wiring/I2C_LV2.PNG)
+
 ### SPI
 You have two options to connect Pixy2 to roboRIO via SPI. You can use the SPI connector or the MXP connector.
 
+First, using PixyMon2, configure Pixy2 for SPI Slave Select communication:
+
+![](https://github.com/charmedlabs/Pixy2LabVIEW/blob/master/documentation/FRC/Wiring/ConfigureDialogSPI.png)
+
 To use the SPI connector, connect Pixy2 as shown:
+
 ![](https://github.com/charmedlabs/Pixy2LabVIEW/blob/master/documentation/FRC/Wiring/SPI1.PNG)
 
 * Pixy 5V (2) --> roboRIO SPI 5V
@@ -58,6 +77,10 @@ To use the SPI connector, connect Pixy2 as shown:
 * Pixy SPI MISO (1) --> roboRIO SPI MISO
 * Pixy SPI SCK (3) --> roboRIO SPI SCLK
 * Pixy SPI SS (7) --> roboRIO SPI CS0 (you have several pin options shown is CS0. Be sure the pin you wire matches your SPI initialization choice in LabVIEW!)
+
+In LabVIEW, use the Init SPI VI and use "SPI On-Board, CSx" bus. You have four choices here. Just be sure to select the correct slave select index (CS0, CS1, CS2, CS3) as the one you wired to roboRIO.
+
+![](https://github.com/charmedlabs/Pixy2LabVIEW/blob/master/documentation/FRC/Wiring/SPI_LV1.png)
 
 To use the MXP connector, connect Pixy2 as shown:
 ![](https://github.com/charmedlabs/Pixy2LabVIEW/blob/master/documentation/FRC/Wiring/SPI2.PNG)
@@ -69,6 +92,10 @@ To use the MXP connector, connect Pixy2 as shown:
 * Pixy SPI SCK (3) --> roboRIO MXP SPI CLK (21)
 * Pixy SPI SS (7) --> roboRIO MXP SPICS (19)
 
+In LabVIEW, use the Init SPI VI and use "SPI MXP" bus:
+
+![](https://github.com/charmedlabs/Pixy2LabVIEW/blob/master/documentation/FRC/Wiring/SPI_LV2.png)
+
 ### UART
 You have only one choice when using Pixy connected directly to roboRIO via UART. That is to use the MXP connector. Connect Pixy2 as shown:
 ![](https://github.com/charmedlabs/Pixy2LabVIEW/blob/master/documentation/FRC/Wiring/UART.PNG)
@@ -78,7 +105,11 @@ You have only one choice when using Pixy connected directly to roboRIO via UART.
 * Pixy UART Tx (4) --> roboRIO MXP UART.RX (10)
 * Pixy UART Rx (1) --> roboRIO MXP UART.TX (14)
 
-Do not attempt to connect Pixy2 directly to the RS-232 port on roboRIO. The voltage levels are incompatible. You will need a RS-232 to TTL converter to use this port.
+In LabVIEW, use the Init UART VI and use "MXP TTL" serial port.
+
+![](https://github.com/charmedlabs/Pixy2LabVIEW/blob/master/documentation/FRC/Wiring/UART_LV.PNG)
+
+Do not attempt to connect Pixy2 directly to the RS-232 port on roboRIO. The voltage levels are incompatible. You will need a RS-232 to TTL converter to use this port. By default the Pixy2 LabVIEW software does not support RS-232 mode, but you can easily enable it by looking at the block diagram of the UART Init VI and removing the case structure that throws the error.
 
 ## Examples
 Use the example finder to locate Pixy2 example VIs.
