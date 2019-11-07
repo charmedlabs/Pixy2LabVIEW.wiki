@@ -25,6 +25,10 @@ Once installation is successful, you'll see:
 Click Finish to complete the installation.
 
 ## Connecting Pixy2 to roboRIO
+First, you need to configure Pixy2 to use the SPI interface. Using PixyMon2, configure Pixy2 for SPI Slave Select communication:
+
+![](https://github.com/charmedlabs/Pixy2LabVIEW/blob/master/documentation/FRC/Wiring/ConfigureDialogSPI.png)
+
 Connecting to Pixy2 can be accomplished in several other ways. See:
 https://github.com/charmedlabs/Pixy2LabVIEW/wiki/Other-Ways-to-Connect-Pixy2
 
