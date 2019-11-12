@@ -2,7 +2,7 @@ Welcome to the Pixy2LabVIEW wiki!
 
 Pixy2LabVIEW now supports FIRST Robotics Competition LabVIEW teams!
 
-# Getting Started with FRC
+# Getting Started with FRC Version
 ## Prerequisites
 You'll need to install 2019 FRC Software from National Instruments: http://www.ni.com/download/labview-for-frc-18.0/7841/en/
 
@@ -25,9 +25,17 @@ Once installation is successful, you'll see:
 Click Finish to complete the installation.
 
 ## Connecting Pixy2 to roboRIO
-First, you need to configure Pixy2 to use the SPI interface. Using PixyMon2, configure Pixy2 for SPI Slave Select communication:
+First, configure Pixy2 to use the SPI interface. Using PixyMon2, configure Pixy2 for SPI Slave Select communication:
 
 ![](https://github.com/charmedlabs/Pixy2LabVIEW/blob/master/documentation/FRC/Wiring/ConfigureDialogSPI.png)
+
+Connect Pixy and roboRIO using the supplied cable:
+
+![](https://github.com/charmedlabs/Pixy2LabVIEW/blob/master/documentation/FRC/Wiring/FRC%20Cable.png)
+
+Notice that you need to connect the cable as shown with the "Pixy2 End" connected to Pixy2 and the other connected to roboRIO.
+
+![](https://github.com/charmedlabs/Pixy2LabVIEW/blob/master/documentation/FRC/Wiring/FRC%20Cable%20Closeup.PNG)
 
 Connecting to Pixy2 can be accomplished in several other ways. See:
 https://github.com/charmedlabs/Pixy2LabVIEW/wiki/Other-Ways-to-Connect-Pixy2
