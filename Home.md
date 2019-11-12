@@ -40,29 +40,23 @@ Notice that you need to connect the cable as shown with the "Pixy2 End" connecte
 Connecting to Pixy2 can be accomplished in several other ways. See:
 https://github.com/charmedlabs/Pixy2LabVIEW/wiki/Other-Ways-to-Connect-Pixy2
 
-## Palette
-The FRC Pixy2 palette can be found in the Third Party palette of the WPI Robotics Library which installs with the 2019 update.
+## Quick Start Project
+We've provided a quickstart project to get you up and running. Find it here:
+https://github.com/charmedlabs/Pixy2LabVIEW/blob/master/test/FRC/FRC%20Quickstart.lvproj
 
-![](https://github.com/charmedlabs/Pixy2LabVIEW/blob/master/documentation/FRC/Installation/Palette.png)
+Open LabVIEW FRC and then open a project by selecting Browse...
+Browse to the Quickstart project and open it.
 
-Give it a try!
+Select the roboRIO, right-click, then click connect.
 
-# Version Info
-### 1.0.0.1
-* Initial release.
-* I2C support only.
+You can now download and run each VI by double-clicking the VI you want to run then clicking the run button. This will download and run the VI on roboRIO and display the output on the PC.
 
-### 1.0.0.2
-* SPI support added.
+Two examples are provided. One that runs color connected components and a second that runs line following mode. Remember that you need to train Pixy2 the color you want to track in CCC mode.
 
-### 1.0.0.3
-* UART support added
+## Next Steps
+Explore the palettes: https://github.com/charmedlabs/Pixy2LabVIEW/wiki/Palettes
 
-### 1.0.0.4
-* additional APIs added - line tracking, get RGB, set camera brightness
-
-### 1.0.0.5
-* fixed palette
+Build a robot to follow lines, chase a colored ball, and more...
 
 Questions? Comments? Need help?
 Contact us on our forums!
